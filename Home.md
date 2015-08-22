@@ -7,3 +7,5 @@
 * [[Branding]] - Ideas regarding how to brand and image Glia
 
 * [[Conferences]] Glia should be at
+
+* [[Physician testers]] - physicians who have volunteered to test devices and tools
