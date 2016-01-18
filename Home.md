@@ -9,3 +9,5 @@
 * [[Conferences]] Glia should be at
 
 * [[Physician testers]] - physicians who have volunteered to test devices and tools
+
+* [[Grant funding]]
