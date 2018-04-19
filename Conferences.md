@@ -7,4 +7,4 @@ These conferences are ordered in order of priority:
 * Yale GHIC
 * ?? European Emergency conference
 * ?? France Emergency conference
-* [Ottawa CSIH conference](https://www.ccgh-csih.ca/ccgh2015/abstracts/&lang=en)
+* [CSIH conference](http://www.csih.org/en/events/canadian-conference-global-health)
