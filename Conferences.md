@@ -1,3 +1,6 @@
+These conferences are ordered in order of priority:
+
+* Geneva Health Forum
 * CAEP
 * SAEM
 * ACEP
